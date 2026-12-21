@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Local exports and private notes (local-first data stays off the repo)
+exports/
+*.local.json
+private-notes/
+guest-notes.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and temp files
+*.log
+tmp/
+.temp/
